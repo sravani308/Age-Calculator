@@ -11,7 +11,7 @@ A simple Age Calculator web application built using HTML, CSS, and JavaScript.
 - JavaScript
 ## Author
 G. Venkata Kota Satya Sravani
-Email: your-email@example.com
+Email: sravanig248@gmail.com
 ## Built For
 Digital Heroes Trial Task
  🚀
